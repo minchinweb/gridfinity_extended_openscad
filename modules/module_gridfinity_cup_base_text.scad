@@ -63,9 +63,9 @@ module cup_base_text(
     ? text_line1_value 
     : str(
       str($num_x),
-      " x ",
+      "×",
       str($num_y),
-      " x ",
+      "×",
       str($num_z));
   
   _text_1_size = text_size > 0 ? text_size : 
